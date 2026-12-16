@@ -9,6 +9,8 @@ on:
 jobs:
   acordar_streamlit:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 10
     steps:
       - name: Clonar repositório
